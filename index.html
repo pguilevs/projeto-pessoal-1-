@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo do Número Secreto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Tela inicial -->
+  <div id="intro">
+  <h1>DESAFIO MATEMÁTICO!</h1>
+  <p>Bem-vindo! Matemática vai te provar que você é totalmente previsível. Escolha um número de 1 a 63 e clique em "Começar o Jogo".</p>
+  <button id="iniciar">Começar o Jogo</button>
+</div>
+
+  <!-- Tela do jogo -->
+  <div id="jogo" style="display: none;">
+    <p id="textoPergunta"><strong>O SEU NÚMERO ESTÁ NESSA IMAGEM?</strong></p>
+    <img id="imagem" src="" alt="Imagem do jogo" width="300">
+    <div>
+      <button id="sim">Sim</button>
+      <button id="nao">Não</button>
+    </div>
+  </div>
+
+  <!-- Tela de resultado -->
+  <div id="resultado" style="display: none;">
+    <h2><strong>A SUA RESPOSTA É:</strong></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
